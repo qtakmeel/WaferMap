@@ -90,16 +90,16 @@ WaferMap <- function(x, y, z,
 data <- read.csv("Data.csv")
 
 # Create the wafer map
-WaferMap(x = data$X, y = data$Y, z = data$thickness)
+# WaferMap(x = data$X, y = data$Y, z = data$thickness)
 
 # With custom options
-#WaferMap(x = data$X, 
-#         y = data$Y, 
-#         z = data$thickness,
-#         title = "Film Thickness Distribution",
-#         legend_name = "Thickness (nm)",
-#         grid_resolution = 300,  # Higher resolution for smoother map
-#         show_points = FALSE)    # Hide measurement points
+WaferMap(x = data$X, 
+         y = data$Y, 
+         z = data$thickness,
+         title = "Film Thickness Distribution",
+         legend_name = "Thickness (A)",
+         grid_resolution = 300,  # Higher resolution for smoother map
+         show_points = FALSE)    # Hide measurement points
 
 # With custom colors
 #WaferMap(x = data$X, 
