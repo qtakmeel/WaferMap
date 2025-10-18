@@ -93,19 +93,19 @@ data <- read.csv("Data.csv")
 # WaferMap(x = data$X, y = data$Y, z = data$thickness)
 
 # With custom options
-# WaferMap(x = data$X, 
-#         y = data$Y, 
-#         z = data$thickness,
-#         title = "Film Thickness Distribution",
-#         legend_name = "Thickness (A)",
-#         grid_resolution = 300,  # Higher resolution for smoother map
-#         show_points = FALSE)    # Hide measurement points
-
-# With custom colors
 WaferMap(x = data$X, 
          y = data$Y, 
          z = data$thickness,
-         colors = c("blue", "green", "yellow", "red"))
+         title = "Film Thickness Distribution",
+         legend_name = "Thickness (A)",
+         grid_resolution = 300,  # Higher resolution for smoother map
+         show_points = FALSE)    # Hide measurement points
+
+# With custom colors
+# WaferMap(x = data$X, 
+#         y = data$Y, 
+#         z = data$thickness,
+#         colors = c("blue", "green", "yellow", "red"))
 
 # Save the plot
 p <- WaferMap(data$X, data$Y, data$thickness)
